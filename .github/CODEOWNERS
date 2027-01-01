@@ -1,0 +1,4 @@
+# Who must approve changes before they can be merged into main.
+# The last matching line wins, so add folder-specific owners below the default.
+
+* @krewsayder
