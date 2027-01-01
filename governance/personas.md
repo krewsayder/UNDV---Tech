@@ -36,7 +36,7 @@ Builds and maintains the cluster's apps.
 
 | Owner | Apps |
 |---|---|
-| TBD | TBD |
+| Less (Discord) | [GW lines engine](../apps/gw-lines-engine/README.md), [Raid watch](../apps/raid-watch/README.md), [Tech-Priest](../apps/tech-priest/README.md), [War prep scripts](../apps/war-prep-scripts/README.md) |
 
 ## Member
 

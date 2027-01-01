@@ -2,7 +2,10 @@
 
 | App | Type | What it does | Status | Roadmap |
 |---|---|---|---|---|
-| _None listed yet_ | | | | |
+| [GW lines engine](gw-lines-engine/README.md) | Other (library used by a Discord bot) | Suggests Guild War defense lines from a member's roster | Available | TBD |
+| [Raid watch](raid-watch/README.md) | Other (scheduled reports) | Posts raid boss clears and player-change flags to leader threads | Available | TBD |
+| [Tech-Priest](tech-priest/README.md) | Discord bot | Answers questions about our Guild War results with `/pray` | Available | TBD |
+| [War prep scripts](war-prep-scripts/README.md) | Desktop app | Lists war zone assignments and draws the war map poster from the game file | Available | TBD |
 
 - **App:** links to the app's page
 - **Type:** website, Discord bot, desktop app or other
